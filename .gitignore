@@ -1,0 +1,12 @@
+﻿.edgeprofile/
+__pycache__/
+*.tmp
+_*.tmp
+update.log
+data/*.tmp
+config_weibo.json
+_shot.png
+*.log
+_b.json
+_check.js
+weibo.log
