@@ -1,13 +1,13 @@
 {
   "city": "天津",
-  "updated": "2026-12-19 16:22",
+  "updated": "2026-12-19 20:03",
   "source": "中国天气网(镜像)",
   "days": [
     {
       "date": "2026-12-19",
       "week": "周六",
-      "tmax": 2,
-      "tmin": -5,
+      "tmax": 1,
+      "tmin": -6,
       "text": "多云",
       "wind": "西北风",
       "rain": false,
