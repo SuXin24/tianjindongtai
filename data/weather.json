@@ -1,23 +1,13 @@
 {
   "city": "天津",
-  "updated": "2026-12-20 18:41",
+  "updated": "2026-12-21 08:09",
   "source": "中国天气网(镜像)",
   "days": [
-    {
-      "date": "2026-12-20",
-      "week": "周日",
-      "tmax": 3,
-      "tmin": -6,
-      "text": "晴",
-      "wind": "西南风",
-      "rain": false,
-      "snow": false
-    },
     {
       "date": "2026-12-21",
       "week": "周一",
       "tmax": 3,
-      "tmin": -6,
+      "tmin": -5,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -27,7 +17,7 @@
       "date": "2026-12-22",
       "week": "周二",
       "tmax": 3,
-      "tmin": -5,
+      "tmin": -6,
       "text": "霾",
       "wind": "北风",
       "rain": false,
@@ -38,7 +28,7 @@
       "week": "周三",
       "tmax": 4,
       "tmin": -5,
-      "text": "多云",
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -46,7 +36,7 @@
     {
       "date": "2026-12-24",
       "week": "周四",
-      "tmax": 2,
+      "tmax": 3,
       "tmin": -4,
       "text": "阴",
       "wind": "东风",
@@ -56,7 +46,7 @@
     {
       "date": "2026-12-25",
       "week": "周五",
-      "tmax": -1,
+      "tmax": -2,
       "tmin": -6,
       "text": "晴",
       "wind": "西北风",
@@ -66,19 +56,19 @@
     {
       "date": "2026-12-26",
       "week": "周六",
-      "tmax": 0,
-      "tmin": -8,
+      "tmax": -1,
+      "tmin": -9,
       "text": "多云",
-      "wind": "西风",
+      "wind": "西北风",
       "rain": false,
       "snow": false
     },
     {
       "date": "2026-12-27",
       "week": "周日",
-      "tmax": 3,
+      "tmax": 2,
       "tmin": -6,
-      "text": "多云",
+      "text": "晴",
       "wind": "西风",
       "rain": false,
       "snow": false
@@ -96,18 +86,18 @@
     {
       "date": "2026-12-29",
       "week": "周二",
-      "tmax": 2,
+      "tmax": 3,
       "tmin": -5,
-      "text": "霾",
-      "wind": "西北风",
+      "text": "多云",
+      "wind": "西风",
       "rain": false,
       "snow": false
     },
     {
       "date": "2026-12-30",
       "week": "周三",
-      "tmax": 3,
-      "tmin": -4,
+      "tmax": 2,
+      "tmin": -5,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -116,8 +106,8 @@
     {
       "date": "2026-12-31",
       "week": "周四",
-      "tmax": 2,
-      "tmin": -3,
+      "tmax": 1,
+      "tmin": -4,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -126,8 +116,8 @@
     {
       "date": "2027-01-01",
       "week": "周五",
-      "tmax": 3,
-      "tmin": -3,
+      "tmax": 2,
+      "tmin": -5,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -137,7 +127,7 @@
       "date": "2027-01-02",
       "week": "周六",
       "tmax": 3,
-      "tmin": -3,
+      "tmin": -4,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -146,12 +136,22 @@
     {
       "date": "2027-01-03",
       "week": "周日",
-      "tmax": 3,
-      "tmin": -2,
-      "text": "霾",
+      "tmax": 1,
+      "tmin": -4,
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
+    },
+    {
+      "date": "2027-01-04",
+      "week": "周一",
+      "tmax": -1,
+      "tmin": -4,
+      "text": "小雪",
+      "wind": "东北风",
+      "rain": false,
+      "snow": true
     }
   ]
 }
