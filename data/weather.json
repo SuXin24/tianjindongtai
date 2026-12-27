@@ -1,23 +1,13 @@
 {
   "city": "天津",
-  "updated": "2026-12-27 12:05",
+  "updated": "2026-12-28 02:49",
   "source": "中国天气网(镜像)",
   "days": [
-    {
-      "date": "2026-12-27",
-      "week": "周日",
-      "tmax": 3,
-      "tmin": -6,
-      "text": "晴",
-      "wind": "西南风",
-      "rain": false,
-      "snow": false
-    },
     {
       "date": "2026-12-28",
       "week": "周一",
       "tmax": 4,
-      "tmin": -5,
+      "tmin": -4,
       "text": "晴",
       "wind": "西北风",
       "rain": false,
@@ -78,7 +68,7 @@
       "week": "周日",
       "tmax": 6,
       "tmin": -3,
-      "text": "晴",
+      "text": "多云",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -108,7 +98,7 @@
       "week": "周三",
       "tmax": 0,
       "tmin": -5,
-      "text": "多云",
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -118,7 +108,7 @@
       "week": "周四",
       "tmax": 1,
       "tmin": -5,
-      "text": "阴",
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -128,7 +118,7 @@
       "week": "周五",
       "tmax": 0,
       "tmin": -5,
-      "text": "阴",
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -138,7 +128,7 @@
       "week": "周六",
       "tmax": 1,
       "tmin": -6,
-      "text": "多云",
+      "text": "晴",
       "wind": "西北风",
       "rain": false,
       "snow": false
@@ -146,10 +136,20 @@
     {
       "date": "2027-01-10",
       "week": "周日",
-      "tmax": -1,
-      "tmin": -4,
+      "tmax": 2,
+      "tmin": -3,
       "text": "多云",
-      "wind": "东北风",
+      "wind": "西北风",
+      "rain": false,
+      "snow": false
+    },
+    {
+      "date": "2027-01-11",
+      "week": "周一",
+      "tmax": 2,
+      "tmin": -3,
+      "text": "晴",
+      "wind": "西风",
       "rain": false,
       "snow": false
     }
